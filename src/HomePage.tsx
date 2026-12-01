@@ -158,7 +158,7 @@ export default function HomePage() {
                 </div>
                 
                 <h1 className="font-['Big_Shoulders_Display',sans-serif] text-5xl sm:text-6xl lg:text-7xl font-extrabold uppercase text-[#FFFFFF] leading-[0.95] tracking-tight mb-6 drop-shadow-sm">
-                  Water Damage in Orlando Escalates Faster Than Almost Any City in America.
+                  In Orlando's Heat and Humidity, Water Damage Escalates Fast.
                 </h1>
 
                 {/* AI Overview & Quick Answer Summary */}
@@ -195,7 +195,7 @@ export default function HomePage() {
                 <div className="pt-6 border-t border-[#254E44] grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs font-['IBM_Plex_Mono',monospace] text-[#D5DCD5]">
                   <div className="flex items-center gap-2">
                     <span className="text-[#E8A33D] font-bold">&check;</span>
-                    <span>Direct tech dispatch, no middleman call centers</span>
+                    <span>Direct connection to a local contractor</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <span className="text-[#E8A33D] font-bold">&check;</span>
@@ -286,7 +286,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* 4. Why Water Damage Escalates Faster in Orlando (6 Cards) */}
+        {/* 4. Why Water Damage Escalates Quickly in Orlando (6 Cards) */}
         <section className="py-20 lg:py-24 bg-[#EAEBE0] border-b border-[#DBDFD1]">
           <div className="max-w-[1180px] mx-auto px-4 sm:px-6">
             <div className="max-w-3xl mb-14">
@@ -294,7 +294,7 @@ export default function HomePage() {
                 Geological &amp; Climatic Realities
               </span>
               <h2 className="font-['Big_Shoulders_Display',sans-serif] text-4xl sm:text-5xl font-extrabold uppercase text-[#16302A] leading-tight">
-                Why Water Damage Escalates Faster in Orlando Than Other Cities
+                Why Water Damage Escalates So Quickly in Orlando
               </h2>
               <p className="text-[#4C594E] text-base sm:text-lg mt-3">
                 Building construction in Central Florida contends with hyper-specific environmental strains. When plumbing breaks or storm surges occur, six distinct regional mechanics accelerate building decay.
@@ -324,7 +324,7 @@ export default function HomePage() {
                   Karst Limestone Drainage Mechanics
                 </h3>
                 <p className="text-sm text-[#4C594E] leading-relaxed">
-                  Orlando rests on porous limestone bedrock and shallow Floridan aquifer pockets. Saturated subterranean soil generates upward hydrostatic pressure, forcing groundwater through micro-fissures in foundational concrete.
+                  Orlando rests on porous limestone bedrock, with a shallow surficial aquifer — the local water table — near the surface and the deep Floridan aquifer far below. Saturated subterranean soil generates upward hydrostatic pressure, forcing groundwater through micro-fissures in foundational concrete.
                 </p>
               </div>
 
@@ -571,7 +571,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* 7. Our Process (5 Numbered Stages) */}
+        {/* 7. Our Process (5 Numbered Steps) */}
         <section id="process" className="py-20 lg:py-24 border-b border-[#DBDFD1]">
           <div className="max-w-[1180px] mx-auto px-4 sm:px-6">
             <div className="max-w-3xl mb-14">
@@ -579,7 +579,7 @@ export default function HomePage() {
                 Standard Operating Procedure
               </span>
               <h2 className="font-['Big_Shoulders_Display',sans-serif] text-4xl sm:text-5xl font-extrabold uppercase text-[#16302A] leading-tight">
-                Our 5-Stage Scientific Restoration Process
+                Our 5-Step Scientific Restoration Process
               </h2>
               <p className="text-[#4C594E] text-base sm:text-lg mt-3">
                 Water damage mitigation cannot be guessed. We apply strict psychrometric formulas to calculate exact airflow and moisture extraction requirements for every room.
@@ -587,7 +587,7 @@ export default function HomePage() {
             </div>
 
             <div className="space-y-4">
-              {/* Stage 1 */}
+              {/* Step 1 */}
               <div className="bg-[#EAEBE0] p-6 sm:p-8 rounded-lg border border-[#DBDFD1] flex flex-col md:flex-row md:items-center gap-6">
                 <div className="w-14 h-14 rounded-lg bg-[#16302A] text-[#E8A33D] font-['Big_Shoulders_Display',sans-serif] text-3xl font-extrabold flex items-center justify-center shrink-0">
                   1
@@ -603,7 +603,7 @@ export default function HomePage() {
                 </div>
               </div>
 
-              {/* Stage 2 */}
+              {/* Step 2 */}
               <div className="bg-[#EAEBE0] p-6 sm:p-8 rounded-lg border border-[#DBDFD1] flex flex-col md:flex-row md:items-center gap-6">
                 <div className="w-14 h-14 rounded-lg bg-[#16302A] text-[#E8A33D] font-['Big_Shoulders_Display',sans-serif] text-3xl font-extrabold flex items-center justify-center shrink-0">
                   2
@@ -619,7 +619,7 @@ export default function HomePage() {
                 </div>
               </div>
 
-              {/* Stage 3 */}
+              {/* Step 3 */}
               <div className="bg-[#EAEBE0] p-6 sm:p-8 rounded-lg border border-[#DBDFD1] flex flex-col md:flex-row md:items-center gap-6">
                 <div className="w-14 h-14 rounded-lg bg-[#16302A] text-[#E8A33D] font-['Big_Shoulders_Display',sans-serif] text-3xl font-extrabold flex items-center justify-center shrink-0">
                   3
@@ -635,7 +635,7 @@ export default function HomePage() {
                 </div>
               </div>
 
-              {/* Stage 4 */}
+              {/* Step 4 */}
               <div className="bg-[#EAEBE0] p-6 sm:p-8 rounded-lg border border-[#DBDFD1] flex flex-col md:flex-row md:items-center gap-6">
                 <div className="w-14 h-14 rounded-lg bg-[#16302A] text-[#E8A33D] font-['Big_Shoulders_Display',sans-serif] text-3xl font-extrabold flex items-center justify-center shrink-0">
                   4
@@ -651,7 +651,7 @@ export default function HomePage() {
                 </div>
               </div>
 
-              {/* Stage 5 */}
+              {/* Step 5 */}
               <div className="bg-[#EAEBE0] p-6 sm:p-8 rounded-lg border border-[#DBDFD1] flex flex-col md:flex-row md:items-center gap-6">
                 <div className="w-14 h-14 rounded-lg bg-[#16302A] text-[#E8A33D] font-['Big_Shoulders_Display',sans-serif] text-3xl font-extrabold flex items-center justify-center shrink-0">
                   5
@@ -1362,7 +1362,7 @@ export default function HomePage() {
           <div className="max-w-[1180px] mx-auto px-4 sm:px-6">
             <div className="max-w-3xl mb-12">
               <span className="font-['IBM_Plex_Mono',monospace] text-xs font-bold uppercase tracking-widest text-[#B3502E] block mb-2">
-                Headquarters &amp; Dispatch Hub
+                Dispatch Hub
               </span>
               <h2 className="font-['Big_Shoulders_Display',sans-serif] text-4xl sm:text-5xl font-extrabold uppercase text-[#16302A] leading-tight">
                 Find Our Orange County Dispatch Office
@@ -1646,7 +1646,7 @@ export default function HomePage() {
                 <li><a href="/services/water-damage-restoration" className="hover:text-[#E8A33D] transition-colors">Emergency Water Extraction</a></li>
                 <li><a href="/services/structural-drying" className="hover:text-[#E8A33D] transition-colors">Industrial Structural Drying</a></li>
                 <li><a href="/services/mold-remediation" className="hover:text-[#E8A33D] transition-colors">Certified Mold Remediation</a></li>
-                <li><a href="/services/flood-damage-restoration" className="hover:text-[#E8A33D] transition-colors">Storm &amp; Hurricane Flood Recovery</a></li>
+                <li><a href="/services/storm-damage-restoration" className="hover:text-[#E8A33D] transition-colors">Storm &amp; Hurricane Flood Recovery</a></li>
                 <li><a href="/services/sewage-cleanup" className="hover:text-[#E8A33D] transition-colors">Category 3 Sewage &amp; Black Water Cleanup</a></li>
                 <li><a href="/services/dehumidification-services" className="hover:text-[#E8A33D] transition-colors">Dehumidification &amp; Moisture Control</a></li>
               </ul>
