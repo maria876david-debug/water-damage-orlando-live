@@ -18,3 +18,7 @@ User-agent: CCBot
 Allow: /
 User-agent: Bingbot
 Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: Perplexity-User
+Allow: /
