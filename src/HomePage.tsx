@@ -218,7 +218,7 @@ export default function HomePage() {
                       Critical Florida Metrics
                     </span>
                     <span className="px-2 py-0.5 rounded bg-[#B3502E] text-white font-['IBM_Plex_Mono',monospace] text-[10px] font-semibold uppercase">
-                      Live Incident Clock
+                      What to Do First
                     </span>
                   </div>
 
@@ -735,7 +735,7 @@ export default function HomePage() {
                   </tr>
                   <tr>
                     <td className="py-4 px-6 font-semibold">On-Site Assessment Cost</td>
-                    <td className="py-4 px-6 bg-[#EAEBE0] font-bold text-[#16302A]">$0 Free On-Site Inspection</td>
+                    <td className="py-4 px-6 bg-[#EAEBE0] font-bold text-[#16302A]">On-Site Inspection (terms confirmed by the contractor)</td>
                     <td className="py-4 px-6 text-[#4C594E]">$150–$350 mandatory trip fee</td>
                     <td className="py-4 px-6 text-[#4C594E]">Varies / verbal non-metered guess</td>
                   </tr>
@@ -1501,7 +1501,7 @@ export default function HomePage() {
                 </button>
                 {openFaq === 1 && (
                   <div className="px-6 pb-6 text-sm text-[#4C594E] leading-relaxed border-t border-[#DBDFD1] pt-4">
-                    No, we provide a $0 free on-site initial moisture assessment for property owners in Orlando and Orange County. Our certified technicians use thermal imaging and non-invasive moisture meters to determine the exact perimeter of water penetration before presenting a transparent scope of work.
+                    No, we provide a $0 on-site initial moisture assessment for property owners in Orlando and Orange County. Our certified technicians use thermal imaging and non-invasive moisture meters to determine the exact perimeter of water penetration before presenting a transparent scope of work.
                   </div>
                 )}
               </div>
