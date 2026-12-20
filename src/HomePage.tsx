@@ -53,7 +53,7 @@ export default function HomePage() {
                 Orlando Rapid Restoration
               </span>
               <span className="font-['IBM_Plex_Mono',monospace] text-[10px] uppercase tracking-wider text-[#4C594E] block mt-0.5">
-                Emergency Dispatch &bull; Orange County, FL
+                Emergency Referral Matching &bull; Orange County, FL
               </span>
             </div>
           </a>
@@ -1438,7 +1438,7 @@ export default function HomePage() {
                     href="tel:+14075579924"
                     className="w-full text-center py-3 rounded-md bg-[#E8A33D] hover:bg-[#C4831F] text-[#16302A] font-bold text-sm uppercase tracking-wider block transition-colors shadow-sm"
                   >
-                    Call (407) 557-9924 For Emergency Dispatch
+                    Call (407) 557-9924 For Emergency Referral Matching
                   </a>
                 </div>
               </div>
@@ -1581,7 +1581,7 @@ export default function HomePage() {
           <div className="max-w-[1180px] mx-auto px-4 sm:px-6 relative z-10 text-center">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#B3502E] text-white font-['IBM_Plex_Mono',monospace] text-xs font-bold uppercase tracking-wider mb-6">
               <span className="w-2 h-2 rounded-full bg-white animate-pulse"></span>
-              24/7 Immediate Emergency Dispatch
+              24/7 Immediate Emergency Referral Matching
             </div>
             
             <h2 className="font-['Big_Shoulders_Display',sans-serif] text-4xl sm:text-6xl font-extrabold uppercase text-white leading-tight max-w-3xl mx-auto mb-6">
@@ -1633,7 +1633,7 @@ export default function HomePage() {
               <address className="not-italic text-xs font-['IBM_Plex_Mono',monospace] text-[#F5F6EF]/90 space-y-1.5 pt-2">
                 <p><strong className="text-white">Address:</strong> 100 N Orange Ave, Orlando, FL 32801</p>
                 <p><strong className="text-white">Emergency Phone:</strong> <a href="tel:+14075579924" className="text-[#E8A33D] hover:underline">(407) 557-9924</a></p>
-                <p><strong className="text-white">Operations:</strong> 24/7 Emergency Dispatch Office</p>
+                <p><strong className="text-white">Operations:</strong> 24/7 Emergency Referral Matching Office</p>
               </address>
             </div>
 
