@@ -170,7 +170,7 @@ export default function HomePage() {
                 </div>
 
                 <p className="text-lg sm:text-xl text-[#D5DCD5] leading-relaxed mb-8 max-w-xl">
-                  Central Florida combines sustained 70%+ relative humidity, a shallow groundwater aquifer, and tropical storm cycles. Moisture trapped inside drywall or concrete subfloors begins cultivating toxic mold colonies within 24 to 48 hours.
+                  Central Florida combines sustained 70%+ relative humidity, a shallow groundwater aquifer, and tropical storm cycles. Moisture trapped inside drywall or concrete subfloors means mold can begin growing within 24 to 48 hours.
                 </p>
 
                 <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 mb-8">
@@ -252,7 +252,7 @@ export default function HomePage() {
 
                       <div className="bg-[#1D3F37] p-3 rounded-lg border border-[#254E44]">
                         <span className="font-['Big_Shoulders_Display',sans-serif] text-3xl font-extrabold text-[#F5F6EF] block">
-                          3–5 DAYS
+                          VARIES
                         </span>
                         <span className="font-['IBM_Plex_Mono',monospace] text-[11px] text-[#E8A33D] block uppercase font-semibold">
                           Structural Dry-Out
@@ -402,7 +402,7 @@ export default function HomePage() {
                 How fast does mold grow after water damage in Florida?
               </h2>
               <p className="text-sm sm:text-base text-[#4C594E] leading-relaxed">
-                Mold spores begin colonizing wet drywall, carpet padding, and wood framing within 24 to 48 hours in Florida's warm climate. High ambient indoor humidity accelerates spore germination, making immediate water extraction and structural drying essential before toxic mycotoxins establish inside structural cavities.
+                Mold spores begin colonizing wet drywall, carpet padding, and wood framing within 24 to 48 hours in Florida's warm climate. High ambient indoor humidity accelerates spore germination, making immediate water extraction and structural drying essential before mold growth becomes established inside structural cavities.
               </p>
             </div>
           </div>
@@ -679,7 +679,7 @@ export default function HomePage() {
                 How long does water damage restoration take in Florida?
               </h2>
               <p className="text-sm sm:text-base text-[#4C594E] leading-relaxed">
-                Standard structural drying requires 3 to 5 days of continuous industrial dehumidification and air movement. Severe Category 3 flood incidents or dense concrete subfloor saturation can extend drying cycles to 7 days before reconstruction and drywall replacement can safely commence.
+                Standard structural drying requires several days of continuous industrial dehumidification and air movement. Severe Category 3 flood incidents or dense concrete subfloor saturation can extend drying cycles to 7 days before reconstruction and drywall replacement can safely commence.
               </p>
             </div>
 
