@@ -240,7 +240,7 @@ export default function HomePage() {
                     <div className="grid grid-cols-2 gap-3">
                       <div className="bg-[#1D3F37] p-3 rounded-lg border border-[#254E44]">
                         <span className="font-['Big_Shoulders_Display',sans-serif] text-3xl font-extrabold text-[#F5F6EF] block">
-                          &lt;60 MIN
+                          24/7
                         </span>
                         <span className="font-['IBM_Plex_Mono',monospace] text-[11px] text-[#E8A33D] block uppercase font-semibold">
                           Emergency Arrival
