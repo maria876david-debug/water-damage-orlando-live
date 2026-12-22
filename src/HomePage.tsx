@@ -32,10 +32,10 @@ export default function HomePage() {
             </div>
             <span className="hidden md:inline text-[#4C594E]">24/7 Field Techs Standing By:</span>
             <a 
-              href="tel:+14075579924" 
+              href="tel:+14073927102" 
               className="font-bold text-[#16302A] hover:text-[#B3502E] underline underline-offset-2 transition-colors inline-flex items-center gap-1"
             >
-              (407) 557-9924
+              (407) 392-7102
             </a>
           </div>
         </div>
@@ -70,13 +70,13 @@ export default function HomePage() {
           {/* Right Side: Phone + CTA */}
           <div className="hidden sm:flex items-center gap-4 shrink-0">
             <a 
-              href="tel:+14075579924" 
+              href="tel:+14073927102" 
               className="text-right hidden xl:block"
             >
-              <span className="block text-base font-bold text-[#16302A] hover:text-[#B3502E] font-['IBM_Plex_Mono',monospace]">(407) 557-9924</span>
+              <span className="block text-base font-bold text-[#16302A] hover:text-[#B3502E] font-['IBM_Plex_Mono',monospace]">(407) 392-7102</span>
             </a>
             <a 
-              href="tel:+14075579924" 
+              href="tel:+14073927102" 
               className="bg-[#E8A33D] hover:bg-[#C4831F] text-[#16302A] px-5 py-2.5 rounded-md font-bold text-sm uppercase tracking-wider transition-colors shadow-sm inline-flex items-center gap-2 whitespace-nowrap"
             >
               <svg className="w-4 h-4 text-[#16302A]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -120,10 +120,10 @@ export default function HomePage() {
             </div>
             <div className="pt-3 border-t border-[#DBDFD1] flex flex-col gap-3">
               <a 
-                href="tel:+14075579924" 
+                href="tel:+14073927102" 
                 className="w-full text-center bg-[#E8A33D] hover:bg-[#C4831F] text-[#16302A] py-3 rounded font-bold uppercase tracking-wider text-sm"
               >
-                Call (407) 557-9924 Now
+                Call (407) 392-7102 Now
               </a>
             </div>
           </div>
@@ -165,7 +165,7 @@ export default function HomePage() {
                 <div className="bg-[#16302A]/90 backdrop-blur-md border-l-4 border-[#E8A33D] border-y border-r border-[#254E44] p-4 sm:p-5 rounded-r-lg mb-6 text-sm text-[#E2E8E0] leading-relaxed shadow-lg">
                   <p>
                     <strong className="text-[#E8A33D] uppercase tracking-wider font-['IBM_Plex_Mono',monospace] text-xs block mb-1">Direct Answer &bull; 24/7 Orlando Emergency Response:</strong>
-                    <strong className="text-[#FFFFFF]">Orlando Rapid Restoration</strong> is an IICRC-certified, Florida-licensed water damage mitigation and mold remediation contractor located at <strong class="text-[#FFFFFF]">100 N Orange Ave, Orlando, FL 32801</strong>. Call <a href="tel:+14075579924" className="text-[#E8A33D] hover:text-[#C4831F] font-bold underline font-['IBM_Plex_Mono',monospace]">(407) 557-9924</a> for immediate dispatch within 45 minutes across Orange County. Our teams provide $0 on-site moisture inspections, infrared thermal leak detection, truck-mounted extraction, structural drying, and direct insurance billing (FL Lic. #MRSR3489 &amp; #CBC1265892).
+                    <strong className="text-[#FFFFFF]">Orlando Rapid Restoration</strong> is an IICRC-certified, Florida-licensed water damage mitigation and mold remediation contractor located at <strong class="text-[#FFFFFF]">100 N Orange Ave, Orlando, FL 32801</strong>. Call <a href="tel:+14073927102" className="text-[#E8A33D] hover:text-[#C4831F] font-bold underline font-['IBM_Plex_Mono',monospace]">(407) 392-7102</a> for immediate dispatch within 45 minutes across Orange County. Our teams provide $0 on-site moisture inspections, infrared thermal leak detection, truck-mounted extraction, structural drying, and direct insurance billing (FL Lic. #MRSR3489 &amp; #CBC1265892).
                   </p>
                 </div>
 
@@ -175,13 +175,13 @@ export default function HomePage() {
 
                 <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 mb-8">
                   <a 
-                    href="tel:+14075579924"
+                    href="tel:+14073927102"
                     className="bg-[#E8A33D] hover:bg-[#C4831F] text-[#16302A] px-7 py-4 rounded-md font-bold text-base uppercase tracking-wider text-center transition-all shadow-md hover:shadow-lg inline-flex justify-center items-center gap-2"
                   >
                     <svg className="w-5 h-5 text-[#16302A]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                     </svg>
-                    Call (407) 557-9924
+                    Call (407) 392-7102
                   </a>
                   <a 
                     href="#process"
@@ -273,7 +273,7 @@ export default function HomePage() {
                         </span>
                       </div>
                       <a 
-                        href="tel:+14075579924"
+                        href="tel:+14073927102"
                         className="bg-[#E8A33D] hover:bg-[#C4831F] text-[#16302A] px-4 py-2 rounded text-xs font-bold uppercase tracking-wider transition-colors font-['IBM_Plex_Mono',monospace]"
                       >
                         Request Tech
@@ -437,7 +437,7 @@ export default function HomePage() {
                     Truck-mounted extraction pumps and weighted subfloor extractors pull hundreds of gallons per minute from tile, wood, and concrete.
                   </p>
                 </div>
-                <a href="tel:+14075579924" className="text-xs font-['IBM_Plex_Mono',monospace] font-bold text-[#E8A33D] hover:text-white uppercase flex items-center gap-1">
+                <a href="tel:+14073927102" className="text-xs font-['IBM_Plex_Mono',monospace] font-bold text-[#E8A33D] hover:text-white uppercase flex items-center gap-1">
                   Dispatch Extraction &rarr;
                 </a>
               </div>
@@ -455,7 +455,7 @@ export default function HomePage() {
                     Industrial LGR dehumidifiers and high-velocity centrifugal air movers drive moisture grains down across subfloors and wall framing.
                   </p>
                 </div>
-                <a href="tel:+14075579924" className="text-xs font-['IBM_Plex_Mono',monospace] font-bold text-[#E8A33D] hover:text-white uppercase flex items-center gap-1">
+                <a href="tel:+14073927102" className="text-xs font-['IBM_Plex_Mono',monospace] font-bold text-[#E8A33D] hover:text-white uppercase flex items-center gap-1">
                   Set Up Drying &rarr;
                 </a>
               </div>
@@ -473,7 +473,7 @@ export default function HomePage() {
                     Negative air pressure chambers, HEPA scrubbing, and EPA-registered antimicrobial applications eradicate active fungal colonies.
                   </p>
                 </div>
-                <a href="tel:+14075579924" className="text-xs font-['IBM_Plex_Mono',monospace] font-bold text-[#E8A33D] hover:text-white uppercase flex items-center gap-1">
+                <a href="tel:+14073927102" className="text-xs font-['IBM_Plex_Mono',monospace] font-bold text-[#E8A33D] hover:text-white uppercase flex items-center gap-1">
                   Mold Inspection &rarr;
                 </a>
               </div>
@@ -491,7 +491,7 @@ export default function HomePage() {
                     Emergency roof tarping, storm surge pumping, structural shoring, and Category 3 flood sanitization following severe named weather.
                   </p>
                 </div>
-                <a href="tel:+14075579924" className="text-xs font-['IBM_Plex_Mono',monospace] font-bold text-[#E8A33D] hover:text-white uppercase flex items-center gap-1">
+                <a href="tel:+14073927102" className="text-xs font-['IBM_Plex_Mono',monospace] font-bold text-[#E8A33D] hover:text-white uppercase flex items-center gap-1">
                   Storm Response &rarr;
                 </a>
               </div>
@@ -509,7 +509,7 @@ export default function HomePage() {
                     Full biohazard containment, hazardous waste disposal, hospital-grade sanitization, and deep antimicrobial floor decontamination.
                   </p>
                 </div>
-                <a href="tel:+14075579924" className="text-xs font-['IBM_Plex_Mono',monospace] font-bold text-[#E8A33D] hover:text-white uppercase flex items-center gap-1">
+                <a href="tel:+14073927102" className="text-xs font-['IBM_Plex_Mono',monospace] font-bold text-[#E8A33D] hover:text-white uppercase flex items-center gap-1">
                   Biohazard Cleanup &rarr;
                 </a>
               </div>
@@ -527,7 +527,7 @@ export default function HomePage() {
                     Precision flood cuts, baseboard salvage, subfloor remediation, and turnkey structural repairs once moisture dry-out stabilizes.
                   </p>
                 </div>
-                <a href="tel:+14075579924" className="text-xs font-['IBM_Plex_Mono',monospace] font-bold text-[#E8A33D] hover:text-white uppercase flex items-center gap-1">
+                <a href="tel:+14073927102" className="text-xs font-['IBM_Plex_Mono',monospace] font-bold text-[#E8A33D] hover:text-white uppercase flex items-center gap-1">
                   Repair Assessment &rarr;
                 </a>
               </div>
@@ -545,7 +545,7 @@ export default function HomePage() {
                     Inventory mapping, ultrasonic cleaning, off-site climate-controlled staging, and document freeze-drying restoration.
                   </p>
                 </div>
-                <a href="tel:+14075579924" className="text-xs font-['IBM_Plex_Mono',monospace] font-bold text-[#E8A33D] hover:text-white uppercase flex items-center gap-1">
+                <a href="tel:+14073927102" className="text-xs font-['IBM_Plex_Mono',monospace] font-bold text-[#E8A33D] hover:text-white uppercase flex items-center gap-1">
                   Contents Triage &rarr;
                 </a>
               </div>
@@ -563,7 +563,7 @@ export default function HomePage() {
                     Clogged air handler condensate drain pan overflow remediation, attic ceiling leak tracing, and concealed pipe acoustic pinpointing.
                   </p>
                 </div>
-                <a href="tel:+14075579924" className="text-xs font-['IBM_Plex_Mono',monospace] font-bold text-[#E8A33D] hover:text-white uppercase flex items-center gap-1">
+                <a href="tel:+14073927102" className="text-xs font-['IBM_Plex_Mono',monospace] font-bold text-[#E8A33D] hover:text-white uppercase flex items-center gap-1">
                   Trace AC Leak &rarr;
                 </a>
               </div>
@@ -957,7 +957,7 @@ export default function HomePage() {
                     <li className="flex items-center gap-2"><span className="text-[#B3502E] font-bold">&check;</span> Antimicrobial surface spray</li>
                   </ul>
                 </div>
-                <a href="tel:+14075579924" className="w-full text-center py-2.5 rounded bg-[#16302A] text-white hover:bg-[#1D3F37] font-bold text-xs uppercase tracking-wider transition-colors">
+                <a href="tel:+14073927102" className="w-full text-center py-2.5 rounded bg-[#16302A] text-white hover:bg-[#1D3F37] font-bold text-xs uppercase tracking-wider transition-colors">
                   Request Free Assessment
                 </a>
               </div>
@@ -980,7 +980,7 @@ export default function HomePage() {
                     <li className="flex items-center gap-2"><span className="text-[#B3502E] font-bold">&check;</span> Daily moisture logs for insurance</li>
                   </ul>
                 </div>
-                <a href="tel:+14075579924" className="w-full text-center py-2.5 rounded bg-[#E8A33D] text-[#16302A] hover:bg-[#C4831F] font-bold text-xs uppercase tracking-wider transition-colors">
+                <a href="tel:+14073927102" className="w-full text-center py-2.5 rounded bg-[#E8A33D] text-[#16302A] hover:bg-[#C4831F] font-bold text-xs uppercase tracking-wider transition-colors">
                   Request Free Assessment
                 </a>
               </div>
@@ -1000,7 +1000,7 @@ export default function HomePage() {
                     <li className="flex items-center gap-2"><span className="text-[#B3502E] font-bold">&check;</span> Turnkey structural reconstruction file</li>
                   </ul>
                 </div>
-                <a href="tel:+14075579924" className="w-full text-center py-2.5 rounded bg-[#16302A] text-white hover:bg-[#1D3F37] font-bold text-xs uppercase tracking-wider transition-colors">
+                <a href="tel:+14073927102" className="w-full text-center py-2.5 rounded bg-[#16302A] text-white hover:bg-[#1D3F37] font-bold text-xs uppercase tracking-wider transition-colors">
                   Request Free Assessment
                 </a>
               </div>
@@ -1415,8 +1415,8 @@ export default function HomePage() {
                       </svg>
                       <div>
                         <strong className="text-[#16302A] block">24/7 Emergency Line:</strong>
-                        <a href="tel:+14075579924" className="font-['IBM_Plex_Mono',monospace] font-bold text-[#16302A] hover:text-[#B3502E]">
-                          (407) 557-9924
+                        <a href="tel:+14073927102" className="font-['IBM_Plex_Mono',monospace] font-bold text-[#16302A] hover:text-[#B3502E]">
+                          (407) 392-7102
                         </a>
                       </div>
                     </div>
@@ -1435,10 +1435,10 @@ export default function HomePage() {
 
                 <div className="pt-6 border-t border-[#DBDFD1] mt-6">
                   <a 
-                    href="tel:+14075579924"
+                    href="tel:+14073927102"
                     className="w-full text-center py-3 rounded-md bg-[#E8A33D] hover:bg-[#C4831F] text-[#16302A] font-bold text-sm uppercase tracking-wider block transition-colors shadow-sm"
                   >
-                    Call (407) 557-9924 For Emergency Referral Matching
+                    Call (407) 392-7102 For Emergency Referral Matching
                   </a>
                 </div>
               </div>
@@ -1594,13 +1594,13 @@ export default function HomePage() {
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <a 
-                href="tel:+14075579924"
+                href="tel:+14073927102"
                 className="w-full sm:w-auto bg-[#E8A33D] hover:bg-[#C4831F] text-[#16302A] px-8 py-4 rounded-md font-bold text-base uppercase tracking-wider transition-colors shadow-lg inline-flex items-center justify-center gap-2"
               >
                 <svg className="w-5 h-5 text-[#16302A]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                 </svg>
-                Call (407) 557-9924 Now
+                Call (407) 392-7102 Now
               </a>
               <a 
                 href="#services"
@@ -1632,7 +1632,7 @@ export default function HomePage() {
               </p>
               <address className="not-italic text-xs font-['IBM_Plex_Mono',monospace] text-[#F5F6EF]/90 space-y-1.5 pt-2">
                 <p><strong className="text-white">Address:</strong> 100 N Orange Ave, Orlando, FL 32801</p>
-                <p><strong className="text-white">Emergency Phone:</strong> <a href="tel:+14075579924" className="text-[#E8A33D] hover:underline">(407) 557-9924</a></p>
+                <p><strong className="text-white">Emergency Phone:</strong> <a href="tel:+14073927102" className="text-[#E8A33D] hover:underline">(407) 392-7102</a></p>
                 <p><strong className="text-white">Operations:</strong> 24/7 Emergency Referral Matching Office</p>
               </address>
             </div>
