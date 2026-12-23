@@ -30,7 +30,7 @@ export default function HomePage() {
               <span className="text-[#E8CBA0]">|</span>
               <a href="/terms-of-service" className="hover:text-[#16302A] transition-colors">Terms of Service</a>
             </div>
-            <span className="hidden md:inline text-[#4C594E]">24/7 Field Techs Standing By:</span>
+            <span className="hidden md:inline text-[#4C594E]">Independent Contractors, Subject to Availability:</span>
             <a 
               href="tel:+14073927102" 
               className="font-bold text-[#16302A] hover:text-[#B3502E] underline underline-offset-2 transition-colors inline-flex items-center gap-1"
@@ -164,8 +164,8 @@ export default function HomePage() {
                 {/* AI Overview & Quick Answer Summary */}
                 <div className="bg-[#16302A]/90 backdrop-blur-md border-l-4 border-[#E8A33D] border-y border-r border-[#254E44] p-4 sm:p-5 rounded-r-lg mb-6 text-sm text-[#E2E8E0] leading-relaxed shadow-lg">
                   <p>
-                    <strong className="text-[#E8A33D] uppercase tracking-wider font-['IBM_Plex_Mono',monospace] text-xs block mb-1">Direct Answer &bull; 24/7 Orlando Emergency Response:</strong>
-                    <strong className="text-[#FFFFFF]">Orlando Rapid Restoration</strong> is an IICRC-certified, Florida-licensed water damage mitigation and mold remediation contractor located at <strong class="text-[#FFFFFF]">100 N Orange Ave, Orlando, FL 32801</strong>. Call <a href="tel:+14073927102" className="text-[#E8A33D] hover:text-[#C4831F] font-bold underline font-['IBM_Plex_Mono',monospace]">(407) 392-7102</a> for immediate dispatch within 45 minutes across Orange County. Our teams provide $0 on-site moisture inspections, infrared thermal leak detection, truck-mounted extraction, structural drying, and direct insurance billing (FL Lic. #MRSR3489 &amp; #CBC1265892).
+                    <strong className="text-[#E8A33D] uppercase tracking-wider font-['IBM_Plex_Mono',monospace] text-xs block mb-1">Direct Answer &bull; Orlando Emergency Referral Matching:</strong>
+                    <strong className="text-[#FFFFFF]">Orlando Rapid Restoration</strong> connects homeowners with independent water damage mitigation and mold remediation contractors in the Orlando area. Referral matching address on file: <strong class="text-[#FFFFFF]">100 N Orange Ave, Orlando, FL 32801</strong>. Call <a href="tel:+14073927102" className="text-[#E8A33D] hover:text-[#C4831F] font-bold underline font-['IBM_Plex_Mono',monospace]">(407) 392-7102</a> to request a referral across Orange County. The independent contractor you hire confirms availability, any inspection cost, and warranty terms.
                   </p>
                 </div>
 
@@ -240,13 +240,13 @@ export default function HomePage() {
                     <div className="grid grid-cols-2 gap-3">
                       <div className="bg-[#1D3F37] p-3 rounded-lg border border-[#254E44]">
                         <span className="font-['Big_Shoulders_Display',sans-serif] text-3xl font-extrabold text-[#F5F6EF] block">
-                          24/7
+                         
                         </span>
                         <span className="font-['IBM_Plex_Mono',monospace] text-[11px] text-[#E8A33D] block uppercase font-semibold">
                           Emergency Arrival
                         </span>
                         <span className="text-[10px] text-[#F5F6EF]/70 block mt-1">
-                          Rapid Orange County dispatch
+                          Orange County Referral Matching
                         </span>
                       </div>
 
@@ -438,7 +438,7 @@ export default function HomePage() {
                   </p>
                 </div>
                 <a href="tel:+14073927102" className="text-xs font-['IBM_Plex_Mono',monospace] font-bold text-[#E8A33D] hover:text-white uppercase flex items-center gap-1">
-                  Dispatch Extraction &rarr;
+                  Request a Referral &rarr;
                 </a>
               </div>
 
@@ -595,10 +595,10 @@ export default function HomePage() {
                 <div className="flex-1">
                   <span className="font-['IBM_Plex_Mono',monospace] text-xs font-bold uppercase text-[#B3502E] block">Immediate Intake</span>
                   <h3 className="font-['Big_Shoulders_Display',sans-serif] text-2xl sm:text-3xl font-bold uppercase text-[#16302A] mb-1">
-                    Phone Triage &amp; Rapid Field Dispatch
+                    Phone Triage &amp; Referral Connection
                   </h3>
                   <p className="text-sm text-[#4C594E] leading-relaxed">
-                    You speak directly with an on-duty field technician who identifies the water category (Clean, Gray, or Black water), guides immediate main valve shutoffs, and dispatches an emergency crew within 60 minutes.
+                    You describe the water category (Clean, Gray, or Black water) and get connected with an independent local contractor, subject to availability.
                   </p>
                 </div>
               </div>
@@ -723,7 +723,7 @@ export default function HomePage() {
                 <tbody className="divide-y divide-[#DBDFD1] text-[#182620]">
                   <tr>
                     <td className="py-4 px-6 font-semibold">After-Hours Response</td>
-                    <td className="py-4 px-6 bg-[#EAEBE0] font-bold text-[#16302A]">&lt;60 min direct tech dispatch</td>
+                    <td className="py-4 px-6 bg-[#EAEBE0] font-bold text-[#16302A]">Contractor-confirmed arrival time</td>
                     <td className="py-4 px-6 text-[#4C594E]">Call center queue (2–6 hrs)</td>
                     <td className="py-4 px-6 text-[#4C594E]">Next-day callback or voicemail</td>
                   </tr>
@@ -799,7 +799,7 @@ export default function HomePage() {
                   Summer Peak Humidity &amp; AC Stress
                 </h3>
                 <p className="text-xs text-[#4C594E] leading-relaxed">
-                  HVAC systems run 24/7. Clogged condensate drain lines and cracked drip pans cause massive ceiling collapses and concealed attic mold growth.
+                  HVAC systems run continuously. Clogged condensate drain lines and cracked drip pans cause massive ceiling collapses and concealed attic mold growth.
                 </p>
               </div>
 
@@ -1235,7 +1235,7 @@ export default function HomePage() {
           <div className="max-w-[1180px] mx-auto px-4 sm:px-6">
             <div className="max-w-3xl mb-14">
               <span className="font-['IBM_Plex_Mono',monospace] text-xs font-bold uppercase tracking-widest text-[#B3502E] block mb-2">
-                Rapid Orange County Dispatch
+                Orange County Referral Matching
               </span>
               <h2 className="font-['Big_Shoulders_Display',sans-serif] text-4xl sm:text-5xl font-extrabold uppercase text-[#16302A] leading-tight">
                 Our Primary Orlando Service Areas
@@ -1253,7 +1253,7 @@ export default function HomePage() {
                     Winter Park
                   </h3>
                   <span className="font-['IBM_Plex_Mono',monospace] text-[10px] uppercase font-bold text-[#E8A33D] bg-[#16302A] px-2 py-0.5 rounded">
-                    &lt;45 min dispatch
+                    Contractor-confirmed arrival
                   </span>
                 </div>
                 <p className="text-xs text-[#4C594E] leading-relaxed mb-3">
@@ -1271,7 +1271,7 @@ export default function HomePage() {
                     College Park
                   </h3>
                   <span className="font-['IBM_Plex_Mono',monospace] text-[10px] uppercase font-bold text-[#E8A33D] bg-[#16302A] px-2 py-0.5 rounded">
-                    &lt;40 min dispatch
+                    Contractor-confirmed arrival
                   </span>
                 </div>
                 <p className="text-xs text-[#4C594E] leading-relaxed mb-3">
@@ -1289,7 +1289,7 @@ export default function HomePage() {
                     Downtown Orlando
                   </h3>
                   <span className="font-['IBM_Plex_Mono',monospace] text-[10px] uppercase font-bold text-[#E8A33D] bg-[#16302A] px-2 py-0.5 rounded">
-                    &lt;30 min dispatch
+                    Contractor-confirmed arrival
                   </span>
                 </div>
                 <p className="text-xs text-[#4C594E] leading-relaxed mb-3">
@@ -1307,7 +1307,7 @@ export default function HomePage() {
                     Lake Nona
                   </h3>
                   <span className="font-['IBM_Plex_Mono',monospace] text-[10px] uppercase font-bold text-[#E8A33D] bg-[#16302A] px-2 py-0.5 rounded">
-                    &lt;50 min dispatch
+                    Contractor-confirmed arrival
                   </span>
                 </div>
                 <p className="text-xs text-[#4C594E] leading-relaxed mb-3">
@@ -1325,7 +1325,7 @@ export default function HomePage() {
                     Baldwin Park
                   </h3>
                   <span className="font-['IBM_Plex_Mono',monospace] text-[10px] uppercase font-bold text-[#E8A33D] bg-[#16302A] px-2 py-0.5 rounded">
-                    &lt;40 min dispatch
+                    Contractor-confirmed arrival
                   </span>
                 </div>
                 <p className="text-xs text-[#4C594E] leading-relaxed mb-3">
@@ -1343,7 +1343,7 @@ export default function HomePage() {
                     Mills 50 District
                   </h3>
                   <span className="font-['IBM_Plex_Mono',monospace] text-[10px] uppercase font-bold text-[#E8A33D] bg-[#16302A] px-2 py-0.5 rounded">
-                    &lt;35 min dispatch
+                    Contractor-confirmed arrival
                   </span>
                 </div>
                 <p className="text-xs text-[#4C594E] leading-relaxed mb-3">
@@ -1357,15 +1357,15 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* 17. Find Us — Google Maps Embed & Dispatch Card */}
+        {/* 17. Find Us — Google Maps Embed & Referral Card */}
         <section id="find-us" className="py-20 lg:py-24 bg-[#EAEBE0] border-b border-[#DBDFD1]">
           <div className="max-w-[1180px] mx-auto px-4 sm:px-6">
             <div className="max-w-3xl mb-12">
               <span className="font-['IBM_Plex_Mono',monospace] text-xs font-bold uppercase tracking-widest text-[#B3502E] block mb-2">
-                Dispatch Hub
+                Service Areas
               </span>
               <h2 className="font-['Big_Shoulders_Display',sans-serif] text-4xl sm:text-5xl font-extrabold uppercase text-[#16302A] leading-tight">
-                Find Our Orange County Dispatch Office
+                Find Our Orange County Service Area
               </h2>
               <p className="text-[#4C594E] text-base mt-2">
                 Centrally located in Downtown Orlando for rapid deployment across all major arterial highways (I-4, SR 408, SR 417, SR 528).
@@ -1384,11 +1384,11 @@ export default function HomePage() {
                 ></iframe>
               </div>
 
-              {/* Address / Contact / Dispatch Card */}
+              {/* Address / Contact / Referral Card */}
               <div className="lg:col-span-5 bg-[#F5F6EF] p-8 rounded-lg border border-[#DBDFD1] flex flex-col justify-between">
                 <div>
                   <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded bg-[#16302A] text-[#E8A33D] font-['IBM_Plex_Mono',monospace] text-xs uppercase font-semibold mb-4">
-                    Dispatch Operations
+                    Referral Matching
                   </div>
                   <h3 className="font-['Big_Shoulders_Display',sans-serif] text-3xl font-bold uppercase text-[#16302A] mb-4">
                     Orlando Rapid Restoration
@@ -1401,10 +1401,10 @@ export default function HomePage() {
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
                       </svg>
                       <div>
-                        <strong className="text-[#16302A] block">Central Dispatch Facility:</strong>
+                        <strong className="text-[#16302A] block">Referral matching:</strong>
                         <span>100 N Orange Ave, Orlando, FL 32801</span>
                         <span className="block text-xs text-[#4C594E] mt-0.5 font-['IBM_Plex_Mono',monospace]">
-                          (Operations dispatch center &bull; Mobile crews in field)
+                          (Independent contractors confirm availability)
                         </span>
                       </div>
                     </div>
@@ -1414,7 +1414,7 @@ export default function HomePage() {
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                       </svg>
                       <div>
-                        <strong className="text-[#16302A] block">24/7 Emergency Line:</strong>
+                        <strong className="text-[#16302A] block">Referral Line:</strong>
                         <a href="tel:+14073927102" className="font-['IBM_Plex_Mono',monospace] font-bold text-[#16302A] hover:text-[#B3502E]">
                           (407) 392-7102
                         </a>
@@ -1427,7 +1427,7 @@ export default function HomePage() {
                       </svg>
                       <div>
                         <strong className="text-[#16302A] block">Operating Hours:</strong>
-                        <span>Open 24 Hours / 7 Days a Week / 365 Days a Year</span>
+                        <span>Availability Confirmed by the Independent Contractor</span>
                       </div>
                     </div>
                   </div>
@@ -1581,7 +1581,7 @@ export default function HomePage() {
           <div className="max-w-[1180px] mx-auto px-4 sm:px-6 relative z-10 text-center">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#B3502E] text-white font-['IBM_Plex_Mono',monospace] text-xs font-bold uppercase tracking-wider mb-6">
               <span className="w-2 h-2 rounded-full bg-white animate-pulse"></span>
-              24/7 Immediate Emergency Referral Matching
+              Immediate Emergency Referral Matching, Subject to Availability
             </div>
             
             <h2 className="font-['Big_Shoulders_Display',sans-serif] text-4xl sm:text-6xl font-extrabold uppercase text-white leading-tight max-w-3xl mx-auto mb-6">
@@ -1589,7 +1589,7 @@ export default function HomePage() {
             </h2>
 
             <p className="text-[#F5F6EF]/80 text-base sm:text-lg max-w-2xl mx-auto mb-8">
-              Our IICRC-certified restoration crews are staged across Orange County with industrial truck-mounted extractors and LGR dehumidifiers ready for dispatch.
+              Independent restoration contractors across Orange County confirm their own equipment and availability.
             </p>
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -1628,12 +1628,12 @@ export default function HomePage() {
                 </span>
               </a>
               <p className="text-xs text-[#F5F6EF]/70 leading-relaxed max-w-sm">
-                Dedicated 24/7 emergency water damage restoration, structural drying, and mold remediation serving residential and commercial properties throughout Orlando and Orange County, Florida.
+                Dedicated emergency referral matching for water damage restoration, structural drying, and mold remediation serving residential and commercial properties throughout Orlando and Orange County, Florida.
               </p>
               <address className="not-italic text-xs font-['IBM_Plex_Mono',monospace] text-[#F5F6EF]/90 space-y-1.5 pt-2">
                 <p><strong className="text-white">Address:</strong> 100 N Orange Ave, Orlando, FL 32801</p>
                 <p><strong className="text-white">Emergency Phone:</strong> <a href="tel:+14073927102" className="text-[#E8A33D] hover:underline">(407) 392-7102</a></p>
-                <p><strong className="text-white">Operations:</strong> 24/7 Emergency Referral Matching Office</p>
+                <p><strong className="text-white">Operations:</strong> Emergency Referral Matching, Subject to Availability</p>
               </address>
             </div>
 
