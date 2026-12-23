@@ -868,7 +868,7 @@ export default function HomePage() {
                     <strong className="text-[#16302A]">Filing Windows &amp; Adjuster Deadlines:</strong> Property owners must report losses promptly. Insurers operate under statutory claim communication windows, requiring complete photographic evidence of pre-mitigation conditions.
                   </p>
                   <p className="bg-[#FBEEDD] p-3.5 rounded border border-[#E8CBA0] text-xs font-semibold text-[#182620]">
-                    &bull; Note: We provide unbiased moisture logs and Xactimate billing for your adjuster, but we do not take over your insurance claim or act as public adjusters.
+                    &bull; Note: The independent contractor you hire provides moisture logs and Xactimate billing documentation for your adjuster. This referral service does not provide those documents, take over your insurance claim, or act as a public adjuster.
                   </p>
                 </div>
               </div>
@@ -977,7 +977,7 @@ export default function HomePage() {
                     <li className="flex items-center gap-2"><span className="text-[#B3502E] font-bold">&check;</span> 2 to 4 rooms / 300–800 sq ft</li>
                     <li className="flex items-center gap-2"><span className="text-[#B3502E] font-bold">&check;</span> Deep subfloor extraction &amp; flood cuts</li>
                     <li className="flex items-center gap-2"><span className="text-[#B3502E] font-bold">&check;</span> 2–3 LGR dehumidifiers + 8 air movers</li>
-                    <li className="flex items-center gap-2"><span className="text-[#B3502E] font-bold">&check;</span> Daily moisture logs for insurance</li>
+                    <li className="flex items-center gap-2"><span className="text-[#B3502E] font-bold">&check;</span> Contractor moisture logs for insurance</li>
                   </ul>
                 </div>
                 <a href="tel:+14073927102" className="w-full text-center py-2.5 rounded bg-[#E8A33D] text-[#16302A] hover:bg-[#C4831F] font-bold text-xs uppercase tracking-wider transition-colors">
