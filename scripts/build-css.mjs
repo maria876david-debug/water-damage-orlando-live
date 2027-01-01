@@ -26,7 +26,7 @@ function walk(dir) {
       html = html.replace(/<iframe(?![^>]*\stitle=)/gi, '<iframe title="Embedded content"');
       html = html.replace(/src="\/images\/hero-optimized\.webp"/g, 'src="/images/hero-optimized-768.webp" srcset="/images/hero-optimized-480.webp 480w, /images/hero-optimized-768.webp 768w, /images/hero-optimized-1200.webp 1200w" sizes="100vw" fetchpriority="high"');
       if (!html.includes('data-a11y-targets')) {
-        html = html.replace('</head>', '<style data-a11y-targets>a,button{position:relative}a::after,button::after{content:"";position:absolute;inset:-12px}</style></head>');
+        html = html.replace('</head>', '<style data-a11y-targets>a,button{position:relative}footer a{display:inline-block;padding:6px 4px}button[aria-label*="slide" i],button[aria-label*="dot" i]{min-width:24px;min-height:24px}.text-secondary,.text-accent{color:#9A3412!important}.bg-secondary{background-color:#9A3412!important}.text-slate-400,.text-gray-400,.text-slate-500,.text-gray-500{color:#475569!important}footer,.text-white\/60,.text-white\/70{color:#E2E8F0!important}</style></head>');
       }
       if (p.endsWith('index.html') && html.includes('hero-optimized') && !html.includes('rel="preload" as="image"')) {
         html = html.replace('</head>', '<link rel="preload" as="image" href="/images/hero-optimized-768.webp" imagesrcset="/images/hero-optimized-480.webp 480w, /images/hero-optimized-768.webp 768w, /images/hero-optimized-1200.webp 1200w" imagesizes="100vw" fetchpriority="high">\n</head>');
