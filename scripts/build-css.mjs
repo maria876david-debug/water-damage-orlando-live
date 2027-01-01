@@ -31,7 +31,7 @@ function walk(dir) {
       if (p.endsWith('index.html') && html.includes('hero-optimized') && !html.includes('rel="preload" as="image"')) {
         html = html.replace('</head>', '<link rel="preload" as="image" href="/images/hero-optimized-768.webp" imagesrcset="/images/hero-optimized-360.webp 360w, /images/hero-optimized-480.webp 480w, /images/hero-optimized-768.webp 768w, /images/hero-optimized-1200.webp 1200w" imagesizes="(max-width:768px) 60vw, 100vw" fetchpriority="high">\n</head>');
       }
-      if (html !== before) writeFileSync(p, html);
+      html = html.replace(/<script (?![^>]*\b(defer|async|type=))/gi, '<script defer ').replace(/<img (?![^>]*(loading=|hero-optimized))/gi, '<img loading="lazy" decoding="async" '); if (html !== before) writeFileSync(p, html);
     }
   }
 }
