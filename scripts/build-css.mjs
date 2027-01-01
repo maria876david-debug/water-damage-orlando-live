@@ -7,9 +7,9 @@ const hero = 'images/hero-optimized.webp';
 if (existsSync(hero)) {
   for (const w of [360, 480, 768, 1200]) {
     await sharp(hero).resize({ width: w, withoutEnlargement: true }).webp({ quality: 30, effort: 6 }).toFile(`images/hero-optimized-${w}.webp`);
-  }
+  }}
 }
-for (const d of ['images','assets/images','public/images']) { if (existsSync(d)) { for (const f of readdirSync(d)) { const p = join(d, f); if (/\.(webp|jpe?g|png)$/i.test(f) && !f.includes('hero-optimized-')) { try { const tmp = p + '.tmp'; const s = sharp(p).resize({ width: 900, withoutEnlargement: true }); if (/\.webp$/i.test(f)) await s.webp({ quality: 35, effort: 6 }).toFile(tmp); else if (/\.png$/i.test(f)) await s.png({ quality: 60, compressionLevel: 9, palette: true }).toFile(tmp); else await s.jpeg({ quality: 45, mozjpeg: true }).toFile(tmp); const { renameSync } = await import('node:fs'); renameSync(tmp, p); } catch {} } } } } const skip = new Set(['node_modules', '.git']);
+
 const skip = new Set(['node_modules', '.git']); function walk(dir) {
   for (const name of readdirSync(dir)) {
     if (skip.has(name)) continue;
@@ -37,3 +37,4 @@ const skip = new Set(['node_modules', '.git']); function walk(dir) {
 }
 walk('.');
 console.log('Tailwind compiled; a11y and hero transforms applied');
+for (const f of readdirSync('images')) { if (/\.webp$/i.test(f) && !f.includes('hero-optimized-')) { try { const p = join('images', f); const b = await sharp(p).resize({ width: 900, withoutEnlargement: true }).webp({ quality: 35, effort: 6 }).toBuffer(); writeFileSync(p, b); } catch {} } }
