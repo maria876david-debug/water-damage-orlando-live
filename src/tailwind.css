@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@source "../**/*.html";
+@source "../assets/**/*.js";
+
+@theme {
+  --color-primary: #1A2B4C;
+  --color-secondary: #FF6B35;
+  --color-accent: #00A8E8;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Oswald", sans-serif;
+  --font-condensed: "Barlow Condensed", sans-serif;
+}
