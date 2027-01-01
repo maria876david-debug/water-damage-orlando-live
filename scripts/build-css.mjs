@@ -8,7 +8,7 @@ if (existsSync(hero)) {
   for (const w of [360, 480, 768, 1200]) {
     await sharp(hero).resize({ width: w, withoutEnlargement: true }).webp({ quality: 30, effort: 6 }).toFile(`images/hero-optimized-${w}.webp`);
   }}
-}
+
 
 const skip = new Set(['node_modules', '.git']); function walk(dir) {
   for (const name of readdirSync(dir)) {
@@ -32,7 +32,7 @@ const skip = new Set(['node_modules', '.git']); function walk(dir) {
         html = html.replace('</head>', '<link rel="preload" as="image" href="/images/hero-optimized-768.webp" imagesrcset="/images/hero-optimized-360.webp 360w, /images/hero-optimized-480.webp 480w, /images/hero-optimized-768.webp 768w, /images/hero-optimized-1200.webp 1200w" imagesizes="(max-width:768px) 60vw, 100vw" fetchpriority="high">\n</head>');
       }
       html = html.replace(/<script (?![^>]*\b(defer|async|type=))/gi, '<script defer ').replace(/<img (?![^>]*(loading=|hero-optimized))/gi, '<img loading="lazy" decoding="async" '); if (html !== before) writeFileSync(p, html);
-    }
+    }}}}}
   }
 }
 walk('.');
