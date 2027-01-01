@@ -4,12 +4,16 @@
   "type": "module",
   "scripts": {
     "dev": "node server.js",
-    "build": "node build-favicons.js && node generate-sitemap.js",
+    "build": "node scripts/build-css.mjs && node build-favicons.js && node generate-sitemap.js",
     "start": "node server.js",
     "lint": "echo 'No linting required'"
   },
   "dependencies": {
     "png-to-ico": "^3.0.2",
     "sharp": "^0.35.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.0",
+    "tailwindcss": "^4.1.0"
   }
 }
