@@ -13,7 +13,7 @@ jobs:
       - run: npm install --no-audit --no-fund
       - run: node --check scripts/build-css.mjs && npm run build
       - run: ls -lh assets/tailwind.css index.html; grep -c 'tailwindcss/browser' index.html || true; grep -o '(407) 392-7102' index.html | head -1
-      - run: python3 -m http.server 8000 &
+      - run: node scripts/serve.mjs &
       - run: sleep 3; curl -s -o /dev/null -w '%{http_code}\n' http://localhost:8000/
       - run: npx -y lighthouse@12 http://localhost:8000/ --output=json --output-path=mobile.json --chrome-flags='--headless=new --no-sandbox' --only-categories=performance,accessibility,best-practices,seo --quiet
       - run: npx -y lighthouse@12 http://localhost:8000/ --preset=desktop --output=json --output-path=desktop.json --chrome-flags='--headless=new --no-sandbox' --only-categories=performance,accessibility,best-practices,seo --quiet
