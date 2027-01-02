@@ -64,7 +64,7 @@ function walk(dir) {
       });
       html = html.replace(/<iframe [^>]*>/g, tag => tag.includes('title=') ? tag : tag.replace('<iframe ', '<iframe title="Embedded content" loading="lazy" '));
       html = html.replace(/<img (?![^>]*(loading=|fetchpriority=|hero-slide))/g, '<img loading="lazy" decoding="async" ');
-      if (html !== before) writeFileSync(p, html);
+      const embed = (html.match(/leads\.leadsmartinc\.com\/js\/embed\/embed\.js\?[^"' ]+/) || [])[0]; if (embed) { html = html.replace(/<script[^>]*>var po_host[\s\S]*?<\/script>/, ''); html = html.replace(/<iframe ([^>]*?)src="https?:\/\/(leads\.leadsmartinc\.com[^"]+)"/g, '<iframe $1data-src="https://$2"'); html = html.replace('</body>', '<script>(()=>{const f=document.querySelector(\'iframe[data-src*=leadsmartinc]\');if(!f)return;let d=false;const load=()=>{if(d)return;d=true;f.src=f.dataset.src;const s=document.createElement(\'script\');s.src=\'https://' + embed + '\';document.body.appendChild(s)};if(\'IntersectionObserver\' in window){const o=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)){o.disconnect();load()}});o.observe(f)}setTimeout(load,4000);addEventListener(\'pointerdown\',load,{once:true})})()<\/script></body>'); } if (p.endsWith('/index.html')) { const css = readFileSync('assets/tailwind.css', 'utf8'); html = html.replace('<link rel="stylesheet" href="/assets/tailwind.css">', '<style>' + css + '</style>'); } if (html !== before) writeFileSync(p, html);
     }
   }
 }
